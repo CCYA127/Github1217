@@ -122,7 +122,7 @@ call :port_busy 8080
 if "!BUSY!"=="1" (
     echo       端口 8080 已被占用，跳过后端启动（可能已在运行）
 ) else (
-    start "辰光Agent-后端 8080" cmd /k "cd /d ""%ROOT%"" && ""%PY%"" -m uvicorn src.main:app --host 127.0.0.1 --port 8080"
+    start "辰光Agent-后端 8080" /d "%ROOT%" "%PY%" -m uvicorn src.main:app --host 127.0.0.1 --port 8080
     echo       后端启动中 ...
 )
 
@@ -130,7 +130,7 @@ call :port_busy 5173
 if "!BUSY!"=="1" (
     echo       端口 5173 已被占用，跳过前端启动（可能已在运行）
 ) else (
-    start "辰光Agent-前端 5173" cmd /k "cd /d ""%ROOT%\app"" && npm.cmd run dev"
+    start "辰光Agent-前端 5173" /d "%ROOT%\app" npm.cmd run dev
     echo       前端启动中 ...
 )
 
