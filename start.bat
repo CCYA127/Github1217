@@ -17,22 +17,21 @@ echo.
 REM ==================== 1. Python 环境 ====================
 echo [1/5] 检查 Python 环境 ...
 set "SYS_PY="
-REM requirements.txt 中锁定的依赖版本暂无 Python 3.15+ 的预编译 wheel，
-REM 因此优先选择受支持的 3.10 ~ 3.14（推荐 3.13）
-for %%V in (3.13 3.12 3.11 3.10 3.14) do (
+REM 支持 Python 3.10 ~ 3.15，优先选择 3.13
+for %%V in (3.13 3.12 3.11 3.10 3.14 3.15) do (
     if not defined SYS_PY (
-        py -%%V -c "import sys; sys.exit(0 if sys.version_info[:2] in [(3,10),(3,11),(3,12),(3,13),(3,14)] else 1)" >nul 2>&1
+        py -%%V -c "import sys; sys.exit(0 if str(sys.version_info[0])+'.'+str(sys.version_info[1]) == '%%V' else 1)" >nul 2>&1
         if not errorlevel 1 set "SYS_PY=py -%%V"
     )
 )
 if not defined SYS_PY (
-    python -c "import sys; sys.exit(0 if sys.version_info[:2] in [(3,10),(3,11),(3,12),(3,13),(3,14)] else 1)" >nul 2>&1
+    python -c "import sys; sys.exit(0 if sys.version_info[:2] in [(3,10),(3,11),(3,12),(3,13),(3,14),(3,15)] else 1)" >nul 2>&1
     if not errorlevel 1 set "SYS_PY=python"
 )
 
 if not defined SYS_PY (
     echo.
-    echo [错误] 未检测到受支持的 Python（需要 3.10 ~ 3.14，推荐 3.13）。
+    echo [错误] 未检测到受支持的 Python（需要 3.10 ~ 3.15，推荐 3.13）。
     echo        请安装 Python 3.13 并勾选 "Add Python to PATH" 后重试。
     echo.
     pause
@@ -43,7 +42,7 @@ REM 仅当 .venv 内的 Python 能正常执行时才视为可用；
 REM 若 .venv 是从其他电脑拷贝而来（基础解释器路径已失效），则删除并重建
 set "VENV_OK=0"
 if exist "%PY%" (
-    "%PY%" -c "import sys; sys.exit(0 if sys.version_info[:2] in [(3,10),(3,11),(3,12),(3,13),(3,14)] else 1)" >nul 2>&1
+    "%PY%" -c "import sys; sys.exit(0 if sys.version_info[:2] in [(3,10),(3,11),(3,12),(3,13),(3,14),(3,15)] else 1)" >nul 2>&1
     if not errorlevel 1 set "VENV_OK=1"
 )
 
