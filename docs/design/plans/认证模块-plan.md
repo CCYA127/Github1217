@@ -8,7 +8,7 @@
 
 **Tech Stack:** Python 3.13、FastAPI、SQLAlchemy 2.0 async、Pydantic v2、PyJWT（HS256）、bcrypt、fakeredis/Redis、loguru、pytest + pytest-asyncio；React 19、TypeScript 5.9、Vite 7、React Router v7、Shadcn UI、Tailwind CSS v4。
 
-**Spec:** `docs/prd/PROJECT_SPEC_V2.md` 第 5 章（CHG-01）、4.3、4.4、4.5、8.1、10.1、10.2；架构基线 `docs/PROJECT_SPEC.md`；总体约定见 `docs/design/plans/总体架构-plan.md`。
+**Spec:** `docs/prd/PROJECT_SPEC_V2.md` 第 5 章（CHG-01）、4.3、4.4、4.5、8.1、10.1、10.2；架构基线 `docs/PROJECT_SPEC_V1.md`；总体约定见 `docs/design/plans/总体架构-plan.md`。
 
 ---
 

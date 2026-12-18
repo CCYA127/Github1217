@@ -5,7 +5,7 @@
 | 文档名称 | 辰光 Agent 平台产品需求文档 V2.0 |
 | 文档版本 | V2.0 |
 | 编制日期 | 2026-12-17 |
-| 前置基线 | `docs/PROJECT_SPEC.md`（V1，项目说明书） |
+| 前置基线 | `docs/PROJECT_SPEC_V1.md`（V1，项目说明书） |
 | 文档状态 | 待人工评审（自审已完成，见附录 C） |
 | 本期主题 | RBAC 模块：认证补齐 + 授权链路补全 |
 
@@ -19,7 +19,7 @@
 
 ### 1.2 与 V1 文档的关系
 
-- `docs/PROJECT_SPEC.md`（V1）保留为历史基线，记录项目架构、已实现模块与开发约定。
+- `docs/PROJECT_SPEC_V1.md`（V1）保留为历史基线，记录项目架构、已实现模块与开发约定。
 - 本文档（V2）取代 V1 作为当前需求基线；V1 中的架构说明、技术栈、开发约定仍然有效，本文档不重复展开，仅在涉及 V2 变更时引用或覆盖。
 - **对 V1 开发状态的修正**：V1 中“RBAC 模块（用户/角色/权限/认证/验证码）✅ 已实现”仅指**数据模型、管理 CRUD 与登录认证**已实现；**授权（权限校验）链路并未实现**。V2 的核心工作即补齐授权链路。
 
@@ -768,7 +768,7 @@ Users ──M:N──> Roles ──M:N──> Permissions
 
 ## 附录 B：参考文档
 
-- `docs/PROJECT_SPEC.md`（V1 项目说明书）
+- `docs/PROJECT_SPEC_V1.md`（V1 项目说明书）
 - `app/docs/00-架构总览.md` ～ `app/docs/10-API接口规范.md`
 - `CLAUDE.md` / `AGENTS.md`（开发规范与命令）
 - `docs/design/ui/ChenguangAgentDesign.md`（UI 设计说明）

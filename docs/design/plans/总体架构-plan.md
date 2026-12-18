@@ -8,7 +8,7 @@
 
 **Tech Stack:** React 19、TypeScript 5.9（`strict`、`noUnusedLocals`、`noUnusedParameters`）、Vite 7、React Router v7、Shadcn UI (Radix UI)、Tailwind CSS v4、Lucide React；Python 3.13、FastAPI、SQLAlchemy 2.0 async、Pydantic v2、pydantic-settings、PyJWT、bcrypt、loguru、pytest + pytest-asyncio；静态原型采用原生 HTML + CSS + JavaScript（无构建依赖，可直接在浏览器打开）。
 
-**Spec:** `docs/prd/PROJECT_SPEC_V2.md`（V2 需求基线）；`docs/PROJECT_SPEC.md`（V1 架构基线）；`app/docs/00-架构总览.md` ～ `10-API接口规范.md`（前端模块基线）；`docs/design/ui/ChenguangAgentDesign.md`（UI 设计基线）。
+**Spec:** `docs/prd/PROJECT_SPEC_V2.md`（V2 需求基线）；`docs/PROJECT_SPEC_V1.md`（V1 架构基线，原 `docs/PROJECT_SPEC.md` 已迁移）；全量整合基线见 `docs/prd/PROJECT_SPEC_V3.md`（章节对应见其 1.2）；`app/docs/00-架构总览.md` ～ `10-API接口规范.md`（前端模块基线）；`docs/design/ui/ChenguangAgentDesign.md`（UI 设计基线）。
 
 ---
 
@@ -857,7 +857,7 @@ erDiagram
 ### Task 1: 设计基线与契约冻结（总体）
 
 **Files:**
-- Read: `docs/prd/PROJECT_SPEC_V2.md`、`docs/PROJECT_SPEC.md`、`src/main.py`、`src/core/deps.py`、`app/src/App.tsx`、`app/src/layouts/DashboardLayout.tsx`
+- Read: `docs/prd/PROJECT_SPEC_V2.md`、`docs/PROJECT_SPEC_V1.md`、`src/main.py`、`src/core/deps.py`、`app/src/App.tsx`、`app/src/layouts/DashboardLayout.tsx`
 - Output: `docs/design/plans/` 下全部模块计划书
 
 **Interfaces:**
